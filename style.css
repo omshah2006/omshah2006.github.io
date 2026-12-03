@@ -30,3 +30,31 @@ a {
 .right-column {
     width: 60%;
 }
+
+.highlight {
+    color: orangered;
+}
+
+.links {
+    word-spacing: 10px;
+}
+
+@media (max-width: 768px) {
+    body {
+        width: auto;
+        margin: 0 16px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+
+    .left-column img {
+        max-width: 50%;
+    }
+}
