@@ -39,6 +39,35 @@ a {
     word-spacing: 10px;
 }
 
+.project {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.project-body p {
+    margin: 4px 0;
+}
+
+.project-title {
+    font-weight: bold;
+}
+
+.project-meta {
+    font-weight: normal;
+    color: gray;
+    font-size: 0.9em;
+    margin-left: 6px;
+}
+
+.project-thumb {
+    width: 96px;
+    height: 72px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
 @media (max-width: 768px) {
     body {
         width: auto;
