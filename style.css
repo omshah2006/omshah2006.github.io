@@ -87,3 +87,16 @@ a {
         max-width: 50%;
     }
 }
+
+.paper {
+    margin-bottom: 20px;
+}
+
+.paper p {
+    margin: 4px 0;
+}
+
+.citation {
+    color: gray;
+    font-size: 0.9em;
+}
