@@ -17,7 +17,7 @@
           Most recently worked at <a href="https://www.blackstar.inc/">Blackstar Computers</a> on audio-language models and firmware development for a human-agent device.
         </p>
         <p>I'm a mathematics and computer science undergraduate at Stanford interested in vision-based AI, model memory, and decision making. 
-          My current coursework comprises Physics 61 (special relativity and mechanics), Phil 150 (formal logic), and E40M (intro to ee).
+          My current coursework comprises CS 161 (algorithms), CS 205L (continuous math methods for ML), CS 229 (machine learning), and Math 151 (probability theory).
           So far I have taken classes in algorithms, probability/statistics, graph theory, advanced linear algebra, and more.
           In the past, my research has taken me from building tools to diagnose neonatal jaundice to reconstructing the surgical scene in 3D.  
           Outside research, I enjoy cartography, dance, and reading the Wall Street Journal every morning.
@@ -26,11 +26,12 @@
         <h3>Projects</h3>
         <!--
           Copy one <div class="project"> block per project. Everything except the title and description is optional:
-          - thumbnail: add <img class="project-thumb" src="images/projects/NAME.jpg" alt="..."> as the first child
+          - thumbnail: <img class="project-thumb" src="images/projects/NAME.jpg" alt="..."> as the first child (square image)
           - meta: year and tools, shown in gray next to the title
           - links: code / demo / writeup, shown in orange below the description
         -->
         <div class="project">
+          <img class="project-thumb" src="images/projects/lovelace.jpg" alt="LoveLace landing page">
           <div class="project-body">
             <p class="project-title">LoveLace</p>
             <p>Turns natural language prompts into 3Blue1Brown-style Manim animations and Desmos graphs. Paired with an assistant that uses a whiteboard and voice for guided lessons.</p>
@@ -38,6 +39,7 @@
           </div>
         </div>
         <div class="project">
+          <img class="project-thumb" src="images/projects/sunapto.jpg" alt="Sunapto game board">
           <div class="project-body">
             <p class="project-title">Sunapto</p>
             <p>A PSpace-complete game inspired by Exekias' painted vase of Ajax and Achilles playing Polis. The goal is to build a bridge to the opponent's side using 27 pieces on a 13x13 board.</p>
@@ -45,6 +47,7 @@
           </div>
         </div>
         <div class="project">
+          <img class="project-thumb" src="images/projects/photo-wall.jpg" alt="Party photo wall">
           <div class="project-body">
             <p class="project-title">Photo Wall</p>
             <p>For my birthday, I coded a small app where my friends could take photos during the party and upload them onto the wall which I then projected onto a bedsheet for everyone to see. All photos are saved and can be shared!</p>
@@ -54,16 +57,25 @@
 
         <h3>Research</h3>
         <div class="paper">
-          <p>Standard 2D laparoscopic video hides depth during minimally invasive surgery, and 3D sensors are expensive and hard to sterilize. Deep learning models predict binary 3D occupancy from a single camera view, reconstructing the surgical scene with an IoU of 0.82.</p>
-          <p class="citation">O. Shah and Y.-H.Su, "3D Occupancy Reconstruction in Dynamic and Deforming Surgical Environments," 2024 International Symposium on Medical Robotics (ISMR), Atlanta, GA, USA, 2024<a href="https://doi.org/10.1109/ISMR63436.2024.10585941" target="_blank"> article</a></p>
+          <span class="paper-num">1</span>
+          <div class="paper-body">
+            <p>Standard 2D laparoscopic video hides depth during minimally invasive surgery, and 3D sensors are expensive and hard to sterilize. Deep learning models predict binary 3D occupancy from a single camera view, reconstructing the surgical scene with an IoU of 0.82.</p>
+            <p class="citation">O. Shah and Y.-H.Su, "3D Occupancy Reconstruction in Dynamic and Deforming Surgical Environments," 2024 International Symposium on Medical Robotics (ISMR), Atlanta, GA, USA, 2024<a href="https://doi.org/10.1109/ISMR63436.2024.10585941" target="_blank"> article</a></p>
+          </div>
         </div>
         <div class="paper">
-          <p>Severe neonatal jaundice affects millions of newborns, but standard bilirubin tests are too expensive for many low- and middle-income countries. A segmentation model reads smartphone photos of blood test strips, and a neural network uses those segmentations to predict total serum bilirubin that closely matches clinical measurements (r = 0.87).</p>
-          <p class="citation">O. Shah, M. Koenig and R. P. Wennberg, "Serum Bilirubin Prediction for Neonates using Segmentation- Guided Neural Networks," 2023 IEEE MIT Undergraduate Research Technology Conference (URTC), Cambridge, MA, USA, 2023<a href="https://doi.org/10.1109/URTC60662.2023.10534956" target="_blank"> article</a></p>
+          <span class="paper-num">2</span>
+          <div class="paper-body">
+            <p>Severe neonatal jaundice affects millions of newborns, but standard bilirubin tests are too expensive for many low- and middle-income countries. A segmentation model reads smartphone photos of blood test strips, and a neural network uses those segmentations to predict total serum bilirubin that closely matches clinical measurements (r = 0.87).</p>
+            <p class="citation">O. Shah, M. Koenig and R. P. Wennberg, "Serum Bilirubin Prediction for Neonates using Segmentation- Guided Neural Networks," 2023 IEEE MIT Undergraduate Research Technology Conference (URTC), Cambridge, MA, USA, 2023<a href="https://doi.org/10.1109/URTC60662.2023.10534956" target="_blank"> article</a></p>
+          </div>
         </div>
         <div class="paper">
-          <p>Poverty surveys in developing nations are slow and costly, leaving long gaps in the data that humanitarian organizations rely on. A two-step transfer learning model predicts surface temperature change from satellite imagery with 80% accuracy, then uses those image features to estimate poverty rates in Ethiopia, outperforming similar prediction models.</p>
-          <p class="citation">O. Shah and K. Tallam, “Novel Machine Learning Approach for Predicting Poverty Using Temperature and Remote Sensing Data in Ethiopia,” arXiv preprint arXiv:2302.14835, 2023<a href="https://arxiv.org/abs/2302.14835" target="_blank"> article</a></p>
+          <span class="paper-num">3</span>
+          <div class="paper-body">
+            <p>Poverty surveys in developing nations are slow and costly, leaving long gaps in the data that humanitarian organizations rely on. A two-step transfer learning model predicts surface temperature change from satellite imagery with 80% accuracy, then uses those image features to estimate poverty rates in Ethiopia, outperforming similar prediction models.</p>
+            <p class="citation">O. Shah and K. Tallam, “Novel Machine Learning Approach for Predicting Poverty Using Temperature and Remote Sensing Data in Ethiopia,” arXiv preprint arXiv:2302.14835, 2023<a href="https://arxiv.org/abs/2302.14835" target="_blank"> article</a></p>
+          </div>
         </div>
 
         <h3>Connect</h3>
