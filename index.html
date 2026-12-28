@@ -13,6 +13,13 @@
       </div>
       <div class="right-column">
         <h1>Om Shah</h1>
+        <p class="links contact">
+          <a href="mailto:omshah@stanford.edu">Email</a>
+          <a href="https://www.linkedin.com/in/omshah10/" target="_blank">LinkedIn</a>
+          <a href="https://github.com/omshah2006" target="_blank">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=pX5y5OQAAAAJ&hl=en" target="_blank">Scholar</a>
+          <a href="https://x.com/omashah_" target="_blank">X</a>
+        </p>
         <p class="highlight">
           Most recently worked at <a href="https://www.blackstar.inc/">Blackstar Computers</a> on audio-language models and firmware development for a human-agent device.
         </p>
@@ -23,6 +30,12 @@
           Outside research, I enjoy cartography, dance, and reading the Wall Street Journal every morning.
         </p>
 
+        <nav class="tabs">
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </nav>
+
+        <section id="projects" class="tab-panel">
         <h3>Projects</h3>
         <!--
           Copy one <div class="project"> block per project. Everything except the title and description is optional:
@@ -55,6 +68,9 @@
           </div>
         </div>
 
+        </section>
+
+        <section id="research" class="tab-panel">
         <h3>Research</h3>
         <div class="paper">
           <span class="paper-num">1</span>
@@ -77,19 +93,27 @@
             <p class="citation">O. Shah and K. Tallam, “Novel Machine Learning Approach for Predicting Poverty Using Temperature and Remote Sensing Data in Ethiopia,” arXiv preprint arXiv:2302.14835, 2023<a href="https://arxiv.org/abs/2302.14835" target="_blank"> article</a></p>
           </div>
         </div>
-
-        <h3>Connect</h3>
-        <p class="links">
-          <a href="mailto:omshah@stanford.edu">Email</a>
-          <a href="https://www.linkedin.com/in/omshah10/" target="_blank">LinkedIn</a>
-          <a href="https://github.com/omshah2006" target="_blank">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=pX5y5OQAAAAJ&hl=en" target="_blank">Scholar</a>
-          <a href="https://x.com/omashah_" target="_blank">X</a>
-        </p>
-        
+        </section>
       </div>
     </div>
 
 
+    <script>
+      // Show one section at a time. Without JavaScript both sections stay visible.
+      document.documentElement.classList.add('js');
+      var tabs = document.querySelectorAll('.tabs a');
+      function show(id) {
+        document.querySelectorAll('.tab-panel').forEach(function (p) { p.hidden = p.id !== id; });
+        tabs.forEach(function (t) { t.classList.toggle('active', t.hash === '#' + id); });
+      }
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function (e) {
+          e.preventDefault();
+          show(t.hash.slice(1));
+          history.replaceState(null, '', t.hash);
+        });
+      });
+      show(location.hash === '#research' ? 'research' : 'projects');
+    </script>
   </body>
 </html>
